@@ -1,8 +1,8 @@
 name = "Anther"
 license = "Custom, see LICENSE.md"
-licenselink = "https://dreamr-design.github.io/dreamr-web/license"
+licenselink = "https://dreamrdesign.com/license"
 description = "Anther Flower Studio, a fictional five-person editorial flower studio in a former print works in Kensington, Philadelphia. It sells weekly and fortnightly subscriptions (the Posy, the Armful, the Statement, and the Studio plan for offices and events), weddings and events, and small workshops, all from fourteen farms within sixty miles. The site is dressed as the studio's weekly magazine, \"Anther Weekly, No. 39\"."
-homepage = "https://dreamr-design.github.io/dreamr-web"
+homepage = "https://dreamrdesign.com"
 tags = ["florist", "flowers", "subscription", "editorial", "magazine", "seasonal", "wedding"]
 features = ["responsive", "forms", "ai-chat"]
 min_version = "0.128.0"
